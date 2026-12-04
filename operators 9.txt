@@ -1,0 +1,11 @@
+import java.util.Scanner;
+public class RemoveLastDigit {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Enter a number N: ");
+        long n = scanner.nextLong();
+        long result = n / 10;
+        System.out.println("Number without the last digit: " + result);
+        scanner.close();
+    }
+}
